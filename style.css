@@ -144,8 +144,12 @@ main, header, footer { position: relative; z-index: 1; }
 .cta { display: flex; flex-wrap: wrap; gap: 14px; }
 .hero-art { position: relative; aspect-ratio: 1; max-width: 420px; margin-inline: auto; width: 100%; }
 .blob {
-  position: absolute; inset: 8%; background: linear-gradient(135deg, var(--grad-a), var(--grad-b) 60%, var(--pop));
+  position: absolute; inset: 8%; overflow: hidden; background: linear-gradient(135deg, var(--grad-a), var(--grad-b) 60%, var(--pop));
   animation: morph 11s ease-in-out infinite; filter: saturate(1.1); box-shadow: 0 40px 90px -30px var(--grad-a);
+}
+.profile-photo {
+  width: 100%; height: 100%; display: block; object-fit: cover; object-position: center 34%;
+  transform: scale(1.02);
 }
 @keyframes morph {
   0%,100% { border-radius: 58% 42% 55% 45% / 50% 55% 45% 50%; transform: rotate(0); }
